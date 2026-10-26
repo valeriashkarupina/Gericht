@@ -1,0 +1,302 @@
+header p {
+  color: #FFFFFF;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #0C0B08;
+}
+body .sec11 {
+  background-position: center;
+  background-image: url(/images/Group\ 91.svg);
+  width: 100%;
+  height: 959px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 74px;
+}
+body .sec11 div p {
+  color: #AAAAAA;
+  width: 523px;
+  margin-top: 15px;
+}
+body .sec11 div button {
+  margin-top: 20px;
+}
+body .sec21 {
+  background-image: url(/images/Group\ 90.svg);
+  width: 100%;
+  height: 900px;
+}
+body .sec21 nav {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  position: relative;
+  top: 240px;
+  left: 140px;
+}
+body .sec21 nav a {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 130%;
+  letter-spacing: 3%;
+  text-transform: capitalize;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+body .sec22 {
+  width: 100%;
+  height: 1020px;
+  text-align: center;
+}
+body .sec22 .paket-z-pid-paketiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+body .sec22 .paket-z-pid-paketiv .paket h2 {
+  font-family: "Cormorant Upright", serif;
+  font-size: 45px;
+  font-weight: 600;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #FFFFFF;
+}
+body .sec22 .paket-z-pid-paketiv .paket div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 42px;
+  margin-top: 30px;
+}
+body .sec22 .paket-z-pid-paketiv .paket div hr {
+  width: 119px;
+  height: 1px;
+  border: none;
+  background-color: #FFFFFF;
+}
+body .sec22 .paket-z-pid-paketiv .paket div h3 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+  width: 202px;
+}
+body .sec22 .paket-z-pid-paketiv .paket div h4 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #FFFFFF;
+}
+body .sec22 .paket-z-pid-paketiv .paket p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+  position: relative;
+  left: -147px;
+  margin-top: 8px;
+}
+body .sec22 .paket-z-pid-paketiv .paket2 h3 {
+  text-align: left;
+}
+body .sec22 .paket-z-pid-paketiv .paket2 p {
+  left: 0px;
+  text-align: left;
+}
+body .sec23 {
+  text-align: center;
+}
+body .sec23 .wrapp {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 1400px;
+  gap: 50px;
+}
+body .sec23 .wrapp .priem {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+  left: 150px;
+  top: 50px;
+}
+body .sec23 .wrapp .priem div p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+  width: 440px;
+}
+body .sec23 .wrapp .priem div h2 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+}
+body .sec23 .wrapp .priem div h5 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #F5EFDB;
+}
+body .sec24 {
+  background-image: url(/images/Video.svg);
+}
+body .sec25 {
+  width: 100%;
+  height: 947px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 111px;
+}
+body .sec25 .pruymu-zapros-stas {
+  display: flex;
+  flex-wrap: wrap;
+  width: 634px;
+  gap: 32px;
+  margin-top: 50px;
+}
+body .sec25 .pruymu-zapros-stas .stas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+body .sec25 .pruymu-zapros-stas .stas h4 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+}
+body .sec25 .pruymu-zapros-stas .stas h5 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+  width: 190px;
+}
+body .sec26 {
+  width: 100%;
+  height: 1000px;
+  text-align: center;
+}
+body .sec26 .gas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  text-align: left;
+  margin-top: 64px;
+}
+body .sec26 .gas .pidgas {
+  display: flex;
+  gap: 222px;
+}
+body .sec26 .gas .pidgas h6 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #FFFFFF;
+}
+body .sec26 .gas a {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  color: #DCCA87;
+  width: 412px;
+}
+body .sec26 .gas h4 {
+  font-family: Cormorant Upright;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+}
+body .sec26 .gas p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+  width: 412px;
+}
+body .sec26 .gas button {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #DCCA87;
+  border: none;
+  background: none;
+  text-align: left;
+}
+body .sec27 {
+  width: 1520px;
+  height: 700px;
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  overflow-x: hidden;
+  margin-left: 200px;
+}
+body .sec27 p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+  width: 491px;
+}
+body .sec27 .dub {
+  display: flex;
+  gap: 32px;
+}
+body .sec27 button {
+  margin-top: 20px;
+}/*# sourceMappingURL=page.css.map */
