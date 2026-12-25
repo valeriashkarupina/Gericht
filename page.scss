@@ -9,11 +9,70 @@ $color-gray: #AAAAAA;
 
 header p {
     color: $color-white;
+    font-family: $font-open;
 }
 
 body {
     overflow-x: hidden;
     background-color: $color-black;
+
+    .faq {
+        width: 100%;
+        height: 1100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+
+        .faq021 {
+            width: 634px;
+            background-color: #242424;
+            margin-top: 16px;
+            padding-left: 24px;
+
+            .btn-nazar {
+                background: none;
+                border: none;
+                width: 100%;
+                color: $color-white;
+                text-align: left;
+                font-size: 23px;
+                height: 90px;
+            }
+
+
+            p {
+                font-family: $font-open;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 175%;
+                letter-spacing: 4%;
+                color: #AAAAAA;
+            }
+
+            .faq-yarik1 {
+                max-height: 0px;
+                opacity: 0;
+                overflow: hidden;
+                transition: 0.5s;
+            }
+
+            &.active {
+                border: 1px solid #DCCA87;
+                padding-bottom: 24px;
+            }
+        }
+
+        .faq021.active .faq-yarik1 {
+            opacity: 1;
+            max-height: 84px;
+        }
+
+        .faq021.active .btn-nazar {
+            color: $color-yellow;
+        }
+
+    }
 
     .sec11 {
         background-position: center;
@@ -36,6 +95,7 @@ body {
                 margin-top: 20px;
             }
         }
+
     }
 
     .sec21 {
@@ -213,6 +273,10 @@ body {
     }
 
     .sec24 {
+        width: 100%;
+        height: 763px;
+        margin-top: 152px;
+        background-position: center;
         background-image: url(/images/Video.svg);
     }
 
@@ -360,8 +424,1290 @@ body {
             gap: 32px;
         }
 
-        button{
+        button {
             margin-top: 20px;
+        }
+    }
+
+    .sec1-team {
+        width: 100%;
+        height: 670px;
+        background-image: url(/images/Group\ 87.svg);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+
+        h1 {
+            font-family: $font-carma;
+            font-weight: 700;
+            font-size: 90px;
+            line-height: 130%;
+            letter-spacing: 4%;
+            text-align: center;
+            text-transform: capitalize;
+            color: $color-yellow;
+        }
+
+        .tusha {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0px;
+
+            button {
+                font-family: $font-carma;
+                font-weight: 700;
+                font-size: 23px;
+                line-height: 130%;
+                letter-spacing: 4%;
+                text-transform: capitalize;
+                color: $color-white;
+                background: none;
+            }
+        }
+    }
+
+    .sec2-team {
+        margin-top: 152px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        flex-wrap: wrap;
+
+        a {
+            text-decoration: none;
+        }
+
+
+        h4 {
+            font-family: $font-carma;
+            font-weight: 600;
+            font-size: 45px;
+            line-height: 130%;
+            letter-spacing: 4%;
+            text-align: center;
+            text-transform: capitalize;
+            color: $color-white;
+            text-align: left;
+        }
+
+        h5 {
+            font-family: Open Sans;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 175%;
+            letter-spacing: 4%;
+            text-align: center;
+            color: $color-white;
+            text-align: left;
+        }
+    }
+
+    .sec2-chef {
+        width: 100%;
+        height: 1000px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+
+        .lapuh {
+            width: 634px;
+            height: 800px;
+        }
+
+        h6 {
+            font-family: $font-open;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 175%;
+            letter-spacing: 4%;
+            color: $color-gray;
+            width: 630px;
+        }
+
+        div {
+            .list {
+                display: flex;
+                justify-content: left;
+                align-items: center;
+                gap: 14px;
+
+                hr {
+                    width: 16px;
+                    height: 1px;
+                    background-color: $color-yellow;
+                    border: none;
+                }
+
+                p {
+                    font-family: $font-carma;
+                    font-weight: 600;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    text-transform: capitalize;
+                    color: #F5EFDB;
+                }
+            }
+        }
+    }
+
+    .sec2-contact {
+        margin-top: 152px;
+        position: relative;
+        left: 205px;
+    }
+
+    .sec25 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        form {
+            display: flex;
+            flex-direction: column;
+
+            button {
+                position: relative;
+                left: -257px;
+            }
+
+            .stasik-pruvit {
+                padding-bottom: 80px;
+            }
+        }
+    }
+
+    .sec-about-1 {
+        text-align: center;
+        margin-top: 100px;
+
+        .sho-tam-oleg {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 143px;
+            margin-top: 50px;
+
+            h6 {
+                font-family: $font-open;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 175%;
+                letter-spacing: 4%;
+                color: $color-gray;
+                width: 523px;
+                text-align: left;
+                margin-bottom: 40px;
+            }
+        }
+
+        h2 {
+            font-family: $font-carma;
+            font-weight: 600;
+            font-size: 45px;
+            line-height: 130%;
+            letter-spacing: 4%;
+            text-transform: capitalize;
+            color: $color-yellow;
+            text-align: left;
+            margin-top: 40px;
+            margin-bottom: 10px;
+        }
+
+        .oleg-poka {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: left;
+            gap: 64px;
+
+            h4 {
+                font-family: $font-carma;
+                font-weight: 400;
+                font-size: 32px;
+                line-height: 130%;
+                letter-spacing: 4%;
+                text-transform: capitalize;
+                color: $color-white;
+                width: 126px;
+                text-align: left;
+            }
+        }
+
+        hr {
+            border: none;
+            height: 100px;
+            width: 0px;
+            border-image-source: radial-gradient(50% 50% at 50% 50%,
+                    #FFFFFF 58.85%,
+                    rgba(255, 255, 255, 0) 100%);
+            border-image-slice: 1;
+            border-width: 0.5px;
+            border-style: solid;
+        }
+    }
+
+    .sec2-service {
+        width: 100%;
+        height: 540px;
+        text-align: center;
+
+        h3 {
+            font-family: $font-carma;
+            font-weight: 700;
+            font-size: 23px;
+            line-height: 130%;
+            letter-spacing: 4%;
+            text-align: center;
+            text-transform: capitalize;
+            color: $color-white;
+            margin-top: 150px;
+        }
+
+        h1 {
+            font-family: $font-carma;
+            font-weight: 600;
+            font-size: 64px;
+            line-height: 130%;
+            letter-spacing: 3%;
+            text-align: center;
+            text-transform: capitalize;
+            color: $color-yellow;
+        }
+
+        p {
+            font-family: $font-open;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 175%;
+            letter-spacing: 4%;
+            text-align: center;
+            color: $color-gray;
+            margin-top: 30px;
+        }
+
+        div {
+            margin-top: 40px;
+
+            .gas1 {
+                width: 137px;
+                height: 44px;
+                font-family: $font-carma;
+                font-weight: 600;
+                font-size: 16px;
+                line-height: 175%;
+                letter-spacing: 4%;
+                text-align: center;
+                color: $color-black;
+                background-color: $color-yellow;
+            }
+
+            .gas2 {
+                width: 137px;
+                height: 44px;
+                font-family: $font-carma;
+                font-weight: 600;
+                font-size: 16px;
+                line-height: 175%;
+                letter-spacing: 4%;
+                text-align: center;
+                color: $color-white;
+                background: none;
+                border: 1px solid $color-yellow;
+            }
+        }
+    }
+
+    .sec2-blog {
+        width: 100%;
+        height: 2000px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 69px;
+
+        .gas {
+            width: 876px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 32px;
+
+            .pidgas {
+                display: flex;
+                justify-content: space-between;
+                width: 412px;
+                margin-top: 24px;
+
+                h6 {
+                    font-family: $font-open;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    color: $color-white;
+                }
+            }
+
+            h4 {
+                font-family: $font-carma;
+                font-weight: 400;
+                font-size: 32px;
+                line-height: 130%;
+                letter-spacing: 4%;
+                text-transform: capitalize;
+                color: $color-yellow;
+                margin-top: 32px;
+            }
+
+            a {
+                font-family: $font-carma;
+                font-weight: 400;
+                font-size: 32px;
+                line-height: 130%;
+                letter-spacing: 4%;
+                text-transform: capitalize;
+                color: $color-yellow;
+
+            }
+
+            p {
+                width: 412px;
+                font-family: $font-open;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 175%;
+                letter-spacing: 4%;
+                color: $color-gray;
+                margin-top: 32px;
+            }
+
+            button {
+                margin-top: 32px;
+                color: $color-yellow;
+                background: none;
+                position: relative;
+                left: -32px;
+            }
+        }
+
+        .tormoz {
+            margin-top: 88px;
+            width: 375px;
+
+            h2 {
+                font-family: $font-carma;
+                font-weight: 400;
+                font-size: 32px;
+                line-height: 130%;
+                letter-spacing: 4%;
+                text-transform: capitalize;
+                color: $color-yellow;
+            }
+
+            form {
+                background-color: #242424;
+                width: 375px;
+                height: 161px;
+                display: flex;
+                flex-direction: column;
+
+
+                div {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 95px;
+                    border-bottom: 1px solid white;
+                    width: 311px;
+
+                    input {
+                        margin-left: -20px;
+                        font-family: $font-open;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 175%;
+                        letter-spacing: 4%;
+                        background: none;
+                        border: none;
+                        width: 251px;
+                        height: 31px;
+                    }
+
+                    input:focus {
+                        border: none;
+                        outline: none;
+                    }
+
+                    button {
+                        background: none;
+                    }
+                }
+            }
+
+            .slavik212px {
+                width: 375px;
+                height: 288px;
+                background-color: #242424;
+                height: 256px;
+                width: 375px;
+                margin-top: 32px;
+                padding-top: 32px;
+
+                h2 {
+                    position: relative;
+                    left: 32px;
+                }
+
+                .aperol {
+                    margin-top: 32px;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    width: 312px;
+                    position: relative;
+                    left: 32px;
+
+
+                    h5 {
+                        font-family: $font-open;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 175%;
+                        letter-spacing: 4%;
+                        background: none;
+                        border: none;
+                        color: #AAAAAA;
+                    }
+
+                    hr {
+                        width: 159px;
+                        height: 1px;
+                    }
+                }
+            }
+
+            .stake {
+                margin-top: 32px;
+                height: 798px;
+                width: 375px;
+                background-color: #242424;
+
+                h2 {
+                    position: relative;
+                    left: 32px;
+                    top: 32px;
+                }
+
+                .nogtik {
+                    display: flex;
+                    gap: 100px;
+
+                    h6 {
+                        font-family: $font-open;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 175%;
+                        letter-spacing: 4%;
+                        color: $color-white;
+                        position: relative;
+                        left: 32px;
+                        margin-top: 32px;
+                    }
+                }
+
+                p {
+                    font-family: $font-open;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    color: #AAAAAA;
+                    width: 311px;
+                    position: relative;
+                    left: 32px;
+                    margin-top: 52px;
+                }
+
+                button {
+                    font-family: $font-carma;
+                    font-weight: 700;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    color: $color-yellow;
+                    background: none;
+                    margin-top: 12px;
+                }
+            }
+
+            .opacha {
+                height: 178px;
+                width: 375px;
+                padding-top: 32px;
+                background-color: #242424;
+                margin-top: 32px;
+
+                h2 {
+                    position: relative;
+                    left: 32px;
+                }
+
+                div {
+                    margin-top: 30px;
+                    position: relative;
+                    left: 32px;
+                    display: flex;
+                    justify-content: left;
+                    align-items: center;
+                    gap: 8px;
+
+                    h4 {
+                        font-family: $font-open;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 175%;
+                        letter-spacing: 4%;
+                        color: #AAAAAA;
+                    }
+
+                    hr {
+                        border: 1px solid #DCCA87;
+                        width: 16px;
+                    }
+                }
+            }
+
+            .bibik {
+                margin-top: 32px;
+                width: 343px;
+                height: 162px;
+                padding-top: 32px;
+                padding-left: 32px;
+                background-color: #242424;
+            }
+        }
+
+        .more {
+            position: absolute;
+            top: 2700px;
+            left: 500px;
+        }
+    }
+
+    .sec2-blog2 {
+        height: 2600px;
+        width: 100%;
+        margin-top: 152px;
+
+        .pink {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1110px;
+
+            h6 {
+                font-family: $font-open;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 175%;
+                letter-spacing: 4%;
+                color: $color-white;
+            }
+        }
+
+        h1 {
+            margin-top: 24px;
+            position: relative;
+            left: 205px;
+        }
+
+        .bicep-heart {
+            margin-top: 40px;
+            position: relative;
+            left: 205px;
+        }
+
+        .drop {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 69px;
+            margin-top: 40px;
+
+            .guralka {
+                width: 850px;
+
+                p {
+                    font-family: $font-open;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    color: $color-gray;
+                    width: 856px;
+                }
+
+                h2 {
+                    font-family: Cormorant Upright;
+                    font-weight: 700;
+                    font-size: 23px;
+                    color: $color-yellow;
+                    line-height: 130%;
+                    letter-spacing: 4%;
+                    text-transform: capitalize;
+                    margin-top: 40px;
+                }
+
+                .vidos {
+                    margin-top: 40px;
+                }
+
+                .list {
+
+                    gap: 14px;
+                    margin-top: 32px;
+                    width: 560px;
+
+                    div {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 8px;
+                        margin-top: 24px;
+
+                        hr {
+                            width: 16px;
+                            height: 1px;
+                            background-color: $color-yellow;
+                            border: none;
+                        }
+
+                        p {
+                            font-family: $font-open;
+                            font-weight: 400;
+                            font-size: 16px;
+                            line-height: 175%;
+                            letter-spacing: 4%;
+                            color: $color-gray;
+                        }
+                    }
+                }
+
+                .quote {
+                    margin-top: 40px;
+                }
+
+                .sur {
+                    .buket {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 32px;
+
+                        div {
+                            h2 {
+                                font-family: Cormorant Upright;
+                                font-weight: 700;
+                                font-size: 23px;
+                                color: $color-yellow;
+                                line-height: 130%;
+                                letter-spacing: 4%;
+                                text-transform: capitalize;
+                            }
+
+                            p {
+                                width: 523px;
+                            }
+                        }
+                    }
+                }
+
+                .rose {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 400px;
+                    margin-top: 56px;
+
+                    .sm {
+                        display: flex;
+                        gap: 32px;
+                        width: 184px;
+
+                        div {
+                            display: flex;
+                            gap: 3px;
+
+                            p {
+                                width: 78px;
+                            }
+                        }
+                    }
+
+                    p {
+                        width: 264px;
+                    }
+                }
+            }
+
+            .tormoz {
+                width: 375px;
+                margin-top: -50px;
+
+                h2 {
+                    font-family: $font-carma;
+                    font-weight: 400;
+                    font-size: 32px;
+                    line-height: 130%;
+                    letter-spacing: 4%;
+                    text-transform: capitalize;
+                    color: $color-yellow;
+                }
+
+                form {
+                    background-color: #242424;
+                    width: 375px;
+                    height: 161px;
+                    display: flex;
+                    flex-direction: column;
+
+
+                    div {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        gap: 95px;
+                        border-bottom: 1px solid white;
+                        width: 311px;
+
+                        input {
+                            margin-left: -20px;
+                            font-family: $font-open;
+                            font-weight: 400;
+                            font-size: 16px;
+                            line-height: 175%;
+                            letter-spacing: 4%;
+                            background: none;
+                            border: none;
+                            width: 251px;
+                            height: 31px;
+                        }
+
+                        input:focus {
+                            border: none;
+                            outline: none;
+                        }
+
+                        button {
+                            background: none;
+                        }
+                    }
+                }
+
+                .slavik212px {
+                    width: 375px;
+                    height: 288px;
+                    background-color: #242424;
+                    height: 256px;
+                    width: 375px;
+                    margin-top: 32px;
+                    padding-top: 32px;
+
+                    h2 {
+                        position: relative;
+                        left: 32px;
+                    }
+
+                    .aperol {
+                        margin-top: 32px;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        width: 312px;
+                        position: relative;
+                        left: 32px;
+
+
+                        h5 {
+                            font-family: $font-open;
+                            font-weight: 400;
+                            font-size: 16px;
+                            line-height: 175%;
+                            letter-spacing: 4%;
+                            background: none;
+                            border: none;
+                            color: #AAAAAA;
+                        }
+
+                        hr {
+                            width: 159px;
+                            height: 1px;
+                        }
+                    }
+                }
+
+                .stake {
+                    margin-top: 32px;
+                    height: 798px;
+                    width: 375px;
+                    background-color: #242424;
+
+                    h2 {
+                        position: relative;
+                        left: 32px;
+                        top: 32px;
+                    }
+
+                    .nogtik {
+                        display: flex;
+                        gap: 100px;
+
+                        h6 {
+                            font-family: $font-open;
+                            font-weight: 400;
+                            font-size: 16px;
+                            line-height: 175%;
+                            letter-spacing: 4%;
+                            color: $color-white;
+                            position: relative;
+                            left: 32px;
+                            margin-top: 32px;
+                        }
+                    }
+
+                    p {
+                        font-family: $font-open;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 175%;
+                        letter-spacing: 4%;
+                        color: #AAAAAA;
+                        width: 311px;
+                        position: relative;
+                        left: 32px;
+                        margin-top: 52px;
+                    }
+
+                    button {
+                        font-family: $font-carma;
+                        font-weight: 700;
+                        font-size: 16px;
+                        line-height: 175%;
+                        letter-spacing: 4%;
+                        color: $color-yellow;
+                        background: none;
+                        margin-top: 12px;
+                    }
+                }
+
+                .opacha {
+                    height: 178px;
+                    width: 375px;
+                    padding-top: 32px;
+                    background-color: #242424;
+                    margin-top: 32px;
+
+                    h2 {
+                        position: relative;
+                        left: 32px;
+                    }
+
+                    div {
+                        margin-top: 30px;
+                        position: relative;
+                        left: 32px;
+                        display: flex;
+                        justify-content: left;
+                        align-items: center;
+                        gap: 8px;
+
+                        h4 {
+                            font-family: $font-open;
+                            font-weight: 400;
+                            font-size: 16px;
+                            line-height: 175%;
+                            letter-spacing: 4%;
+                            color: #AAAAAA;
+                        }
+
+                        hr {
+                            border: 1px solid #DCCA87;
+                            width: 16px;
+                        }
+                    }
+                }
+
+                .bibik {
+                    margin-top: 32px;
+                    width: 343px;
+                    height: 162px;
+                    padding-top: 32px;
+                    padding-left: 32px;
+                    background-color: #242424;
+                }
+            }
+        }
+    }
+
+    .sec3-blog {
+        width: 100%;
+        height: 1000px;
+
+        h2 {
+            font-family: $font-carma;
+            font-weight: 400;
+            font-size: 32px;
+            line-height: 130%;
+            letter-spacing: 4%;
+            text-transform: capitalize;
+            color: $color-yellow;
+            position: relative;
+            left: 310px;
+        }
+
+        .miniau-hlopzia {
+            margin-top: 32px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+
+            p {
+                font-family: $font-open;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 175%;
+                letter-spacing: 4%;
+                vertical-align: middle;
+                color: $color-gray;
+                margin-top: 5px;
+            }
+
+            .div1 {
+                display: flex;
+                gap: 572px;
+            }
+        }
+
+        .pups2 {
+            position: relative;
+            left: 121px;
+
+            .div1 {
+                p {
+                    position: relative;
+                    left: -130px;
+                }
+            }
+        }
+
+        form {
+            position: relative;
+            left: 484px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            flex-direction: column;
+
+            div {
+                display: flex;
+                gap: 32px;
+
+                h5 {
+                    font-family: $font-open;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    vertical-align: middle;
+                    color: $color-white;
+                }
+
+                p {
+                    font-family: $font-open;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    vertical-align: middle;
+                    color: $color-gray;
+                }
+            }
+
+            input {
+                width: 635px;
+                padding-bottom: 110px;
+            }
+        }
+    }
+
+    .sec4-blog {
+        form {
+            position: relative;
+            left: 382px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            flex-direction: column;
+
+
+            h2 {
+                font-family: $font-carma;
+                font-weight: 400;
+                font-size: 32px;
+                line-height: 130%;
+                letter-spacing: 4%;
+                text-transform: capitalize;
+                color: $color-yellow;
+            }
+
+            .stas-gazuy {
+                width: 635px;
+                padding-bottom: 110px;
+            }
+
+            .maxbr-gandon {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 32px;
+
+                input {
+                    width: 301px;
+                    height: 60px;
+                }
+            }
+
+            .maxbr-loh {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 8px;
+
+                p {
+                    font-family: $font-open;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 175%;
+                    letter-spacing: 4%;
+                    vertical-align: middle;
+                    color: $color-gray;
+                }
+            }
+
+            .checkbox0 {
+                width: 18px;
+                height: 18px;
+                background: none;
+                border: 1px solid #DCCA87;
+            }
+        }
+    }
+
+    .sec1-menu {
+        width: 100%;
+        height: 685px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 129px;
+
+        div {
+            width: 495px;
+
+            p {
+                margin-top: 28px;
+                font-family: $font-open;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                line-height: 175%;
+                letter-spacing: 4%;
+                color: $color-gray;
+            }
+
+            h4 {
+                margin-top: 28px;
+                font-family: $font-open;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 12px;
+                line-height: 175%;
+                letter-spacing: 15%;
+                color: $color-yellow;
+            }
+        }
+    }
+
+    .sec2-menu {
+        width: 100%;
+        height: 2000px;
+
+        .anaste {
+            position: relative;
+            left: 200px;
+            margin-bottom: 33px;
+            margin-top: 130px;
+        }
+
+
+        .top1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 32px;
+
+
+
+            h1 {
+                font-family: $font-carma;
+                font-weight: 600;
+                font-style: SemiBold;
+                font-size: 64px;
+                color: $color-yellow;
+                line-height: 130%;
+                letter-spacing: 4%;
+                position: relative;
+                top: -15px;
+            }
+
+            hr {
+                width: 992px;
+                border: 1px solid #DCCA8757;
+                position: relative;
+                top: 5px;
+            }
+
+            h5 {
+                font-family: $font-carma;
+                font-weight: 600;
+                font-style: SemiBold;
+                font-size: 32px;
+                color: $color-yellow;
+                line-height: 130%;
+                letter-spacing: 12%;
+            }
+        }
+
+        .top2 {
+            gap: 60px;
+        }
+
+        .niam {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 32px;
+
+            div {
+                width: 412px;
+
+                h5 {
+                    font-family: $font-carma;
+                    font-weight: 400;
+                    font-size: 32px;
+                    line-height: 130%;
+                    letter-spacing: 4%;
+                    text-transform: capitalize;
+                    color: $color-yellow;
+                }
+
+                p {
+                    font-family: $font-open;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 16px;
+                    color: $color-gray;
+                    line-height: 175%;
+                    letter-spacing: 1.5%;
+                }
+            }
+        }
+    }
+
+    .modalka {
+        display: none;
+        width: 720px;
+        height: 680px;
+        position: fixed;
+        top: 150px;
+        left: 510px;
+        background-color: $color-black;
+        z-index: 9999999999;
+        text-align: center;
+        border: #DCCA87 1px solid;
+
+        .close {
+            position: relative;
+            left: 320px;
+            top: 20px;
+        }
+
+        p {
+            font-family: Open Sans;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 15px;
+            color: $color-gray;
+            line-height: 175%;
+            letter-spacing: 0%;
+            text-align: center;
+            margin-bottom: -25px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            .de-drop {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 20px;
+
+                div {
+                    h5 {
+                        margin-bottom: 10px;
+                        text-align: left;
+                        font-family: Cormorant Upright;
+                        font-weight: 700;
+                        font-style: Bold;
+                        font-size: 18px;
+                        color: #F5EFDB;
+                        line-height: 130%;
+                    }
+
+                    input {
+                        width: 285px;
+                    }
+                }
+            }
+
+            .nema-dropa{
+                h5 {
+                        margin-bottom: 10px;
+                        text-align: left;
+                        font-family: Cormorant Upright;
+                        font-weight: 700;
+                        font-style: Bold;
+                        font-size: 18px;
+                        color: #F5EFDB;
+                        line-height: 130%;
+                    }
+
+                input{
+                    width: 610px;
+                }
+            }
+            button{
+                width: 630px;
+height: 52px;
+            }
         }
     }
 }

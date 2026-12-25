@@ -1,10 +1,59 @@
 header p {
   color: #FFFFFF;
+  font-family: "Open Sans", sans-serif;
 }
 
 body {
   overflow-x: hidden;
   background-color: #0C0B08;
+}
+body .faq {
+  width: 100%;
+  height: 1100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+body .faq .faq021 {
+  width: 634px;
+  background-color: #242424;
+  margin-top: 16px;
+  padding-left: 24px;
+}
+body .faq .faq021 .btn-nazar {
+  background: none;
+  border: none;
+  width: 100%;
+  color: #FFFFFF;
+  text-align: left;
+  font-size: 23px;
+  height: 90px;
+}
+body .faq .faq021 p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+}
+body .faq .faq021 .faq-yarik1 {
+  max-height: 0px;
+  opacity: 0;
+  overflow: hidden;
+  transition: 0.5s;
+}
+body .faq .faq021.active {
+  border: 1px solid #DCCA87;
+  padding-bottom: 24px;
+}
+body .faq .faq021.active .faq-yarik1 {
+  opacity: 1;
+  max-height: 84px;
+}
+body .faq .faq021.active .btn-nazar {
+  color: #DCCA87;
 }
 body .sec11 {
   background-position: center;
@@ -168,6 +217,10 @@ body .sec23 .wrapp .priem div h5 {
   color: #F5EFDB;
 }
 body .sec24 {
+  width: 100%;
+  height: 763px;
+  margin-top: 152px;
+  background-position: center;
   background-image: url(/images/Video.svg);
 }
 body .sec25 {
@@ -299,4 +352,1103 @@ body .sec27 .dub {
 }
 body .sec27 button {
   margin-top: 20px;
+}
+body .sec1-team {
+  width: 100%;
+  height: 670px;
+  background-image: url(/images/Group\ 87.svg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+body .sec1-team h1 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 700;
+  font-size: 90px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #DCCA87;
+}
+body .sec1-team .tusha {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0px;
+}
+body .sec1-team .tusha button {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #FFFFFF;
+  background: none;
+}
+body .sec2-team {
+  margin-top: 152px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+body .sec2-team a {
+  text-decoration: none;
+}
+body .sec2-team h4 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 600;
+  font-size: 45px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #FFFFFF;
+  text-align: left;
+}
+body .sec2-team h5 {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-align: center;
+  color: #FFFFFF;
+  text-align: left;
+}
+body .sec2-chef {
+  width: 100%;
+  height: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+body .sec2-chef .lapuh {
+  width: 634px;
+  height: 800px;
+}
+body .sec2-chef h6 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+  width: 630px;
+}
+body .sec2-chef div .list {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 14px;
+}
+body .sec2-chef div .list hr {
+  width: 16px;
+  height: 1px;
+  background-color: #DCCA87;
+  border: none;
+}
+body .sec2-chef div .list p {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #F5EFDB;
+}
+body .sec2-contact {
+  margin-top: 152px;
+  position: relative;
+  left: 205px;
+}
+body .sec25 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+body .sec25 form {
+  display: flex;
+  flex-direction: column;
+}
+body .sec25 form button {
+  position: relative;
+  left: -257px;
+}
+body .sec25 form .stasik-pruvit {
+  padding-bottom: 80px;
+}
+body .sec-about-1 {
+  text-align: center;
+  margin-top: 100px;
+}
+body .sec-about-1 .sho-tam-oleg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 143px;
+  margin-top: 50px;
+}
+body .sec-about-1 .sho-tam-oleg h6 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+  width: 523px;
+  text-align: left;
+  margin-bottom: 40px;
+}
+body .sec-about-1 h2 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 600;
+  font-size: 45px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+  text-align: left;
+  margin-top: 40px;
+  margin-bottom: 10px;
+}
+body .sec-about-1 .oleg-poka {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+  gap: 64px;
+}
+body .sec-about-1 .oleg-poka h4 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #FFFFFF;
+  width: 126px;
+  text-align: left;
+}
+body .sec-about-1 hr {
+  border: none;
+  height: 100px;
+  width: 0px;
+  border-image-source: radial-gradient(50% 50% at 50% 50%, #FFFFFF 58.85%, rgba(255, 255, 255, 0) 100%);
+  border-image-slice: 1;
+  border-width: 0.5px;
+  border-style: solid;
+}
+body .sec2-service {
+  width: 100%;
+  height: 540px;
+  text-align: center;
+}
+body .sec2-service h3 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #FFFFFF;
+  margin-top: 150px;
+}
+body .sec2-service h1 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 130%;
+  letter-spacing: 3%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #DCCA87;
+}
+body .sec2-service p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-align: center;
+  color: #AAAAAA;
+  margin-top: 30px;
+}
+body .sec2-service div {
+  margin-top: 40px;
+}
+body .sec2-service div .gas1 {
+  width: 137px;
+  height: 44px;
+  font-family: "Cormorant Upright", serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-align: center;
+  color: #0C0B08;
+  background-color: #DCCA87;
+}
+body .sec2-service div .gas2 {
+  width: 137px;
+  height: 44px;
+  font-family: "Cormorant Upright", serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  text-align: center;
+  color: #FFFFFF;
+  background: none;
+  border: 1px solid #DCCA87;
+}
+body .sec2-blog {
+  width: 100%;
+  height: 2000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 69px;
+}
+body .sec2-blog .gas {
+  width: 876px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+body .sec2-blog .gas .pidgas {
+  display: flex;
+  justify-content: space-between;
+  width: 412px;
+  margin-top: 24px;
+}
+body .sec2-blog .gas .pidgas h6 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #FFFFFF;
+}
+body .sec2-blog .gas h4 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+  margin-top: 32px;
+}
+body .sec2-blog .gas a {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+}
+body .sec2-blog .gas p {
+  width: 412px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+  margin-top: 32px;
+}
+body .sec2-blog .gas button {
+  margin-top: 32px;
+  color: #DCCA87;
+  background: none;
+  position: relative;
+  left: -32px;
+}
+body .sec2-blog .tormoz {
+  margin-top: 88px;
+  width: 375px;
+}
+body .sec2-blog .tormoz h2 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+}
+body .sec2-blog .tormoz form {
+  background-color: #242424;
+  width: 375px;
+  height: 161px;
+  display: flex;
+  flex-direction: column;
+}
+body .sec2-blog .tormoz form div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 95px;
+  border-bottom: 1px solid white;
+  width: 311px;
+}
+body .sec2-blog .tormoz form div input {
+  margin-left: -20px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  background: none;
+  border: none;
+  width: 251px;
+  height: 31px;
+}
+body .sec2-blog .tormoz form div input:focus {
+  border: none;
+  outline: none;
+}
+body .sec2-blog .tormoz form div button {
+  background: none;
+}
+body .sec2-blog .tormoz .slavik212px {
+  width: 375px;
+  height: 288px;
+  background-color: #242424;
+  height: 256px;
+  width: 375px;
+  margin-top: 32px;
+  padding-top: 32px;
+}
+body .sec2-blog .tormoz .slavik212px h2 {
+  position: relative;
+  left: 32px;
+}
+body .sec2-blog .tormoz .slavik212px .aperol {
+  margin-top: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 312px;
+  position: relative;
+  left: 32px;
+}
+body .sec2-blog .tormoz .slavik212px .aperol h5 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  background: none;
+  border: none;
+  color: #AAAAAA;
+}
+body .sec2-blog .tormoz .slavik212px .aperol hr {
+  width: 159px;
+  height: 1px;
+}
+body .sec2-blog .tormoz .stake {
+  margin-top: 32px;
+  height: 798px;
+  width: 375px;
+  background-color: #242424;
+}
+body .sec2-blog .tormoz .stake h2 {
+  position: relative;
+  left: 32px;
+  top: 32px;
+}
+body .sec2-blog .tormoz .stake .nogtik {
+  display: flex;
+  gap: 100px;
+}
+body .sec2-blog .tormoz .stake .nogtik h6 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #FFFFFF;
+  position: relative;
+  left: 32px;
+  margin-top: 32px;
+}
+body .sec2-blog .tormoz .stake p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+  width: 311px;
+  position: relative;
+  left: 32px;
+  margin-top: 52px;
+}
+body .sec2-blog .tormoz .stake button {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #DCCA87;
+  background: none;
+  margin-top: 12px;
+}
+body .sec2-blog .tormoz .opacha {
+  height: 178px;
+  width: 375px;
+  padding-top: 32px;
+  background-color: #242424;
+  margin-top: 32px;
+}
+body .sec2-blog .tormoz .opacha h2 {
+  position: relative;
+  left: 32px;
+}
+body .sec2-blog .tormoz .opacha div {
+  margin-top: 30px;
+  position: relative;
+  left: 32px;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 8px;
+}
+body .sec2-blog .tormoz .opacha div h4 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+}
+body .sec2-blog .tormoz .opacha div hr {
+  border: 1px solid #DCCA87;
+  width: 16px;
+}
+body .sec2-blog .tormoz .bibik {
+  margin-top: 32px;
+  width: 343px;
+  height: 162px;
+  padding-top: 32px;
+  padding-left: 32px;
+  background-color: #242424;
+}
+body .sec2-blog .more {
+  position: absolute;
+  top: 2700px;
+  left: 500px;
+}
+body .sec2-blog2 {
+  height: 2600px;
+  width: 100%;
+  margin-top: 152px;
+}
+body .sec2-blog2 .pink {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1110px;
+}
+body .sec2-blog2 .pink h6 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #FFFFFF;
+}
+body .sec2-blog2 h1 {
+  margin-top: 24px;
+  position: relative;
+  left: 205px;
+}
+body .sec2-blog2 .bicep-heart {
+  margin-top: 40px;
+  position: relative;
+  left: 205px;
+}
+body .sec2-blog2 .drop {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 69px;
+  margin-top: 40px;
+}
+body .sec2-blog2 .drop .guralka {
+  width: 850px;
+}
+body .sec2-blog2 .drop .guralka p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+  width: 856px;
+}
+body .sec2-blog2 .drop .guralka h2 {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 23px;
+  color: #DCCA87;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  margin-top: 40px;
+}
+body .sec2-blog2 .drop .guralka .vidos {
+  margin-top: 40px;
+}
+body .sec2-blog2 .drop .guralka .list {
+  gap: 14px;
+  margin-top: 32px;
+  width: 560px;
+}
+body .sec2-blog2 .drop .guralka .list div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+body .sec2-blog2 .drop .guralka .list div hr {
+  width: 16px;
+  height: 1px;
+  background-color: #DCCA87;
+  border: none;
+}
+body .sec2-blog2 .drop .guralka .list div p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+}
+body .sec2-blog2 .drop .guralka .quote {
+  margin-top: 40px;
+}
+body .sec2-blog2 .drop .guralka .sur .buket {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+body .sec2-blog2 .drop .guralka .sur .buket div h2 {
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-size: 23px;
+  color: #DCCA87;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+}
+body .sec2-blog2 .drop .guralka .sur .buket div p {
+  width: 523px;
+}
+body .sec2-blog2 .drop .guralka .rose {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 400px;
+  margin-top: 56px;
+}
+body .sec2-blog2 .drop .guralka .rose .sm {
+  display: flex;
+  gap: 32px;
+  width: 184px;
+}
+body .sec2-blog2 .drop .guralka .rose .sm div {
+  display: flex;
+  gap: 3px;
+}
+body .sec2-blog2 .drop .guralka .rose .sm div p {
+  width: 78px;
+}
+body .sec2-blog2 .drop .guralka .rose p {
+  width: 264px;
+}
+body .sec2-blog2 .drop .tormoz {
+  width: 375px;
+  margin-top: -50px;
+}
+body .sec2-blog2 .drop .tormoz h2 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+}
+body .sec2-blog2 .drop .tormoz form {
+  background-color: #242424;
+  width: 375px;
+  height: 161px;
+  display: flex;
+  flex-direction: column;
+}
+body .sec2-blog2 .drop .tormoz form div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 95px;
+  border-bottom: 1px solid white;
+  width: 311px;
+}
+body .sec2-blog2 .drop .tormoz form div input {
+  margin-left: -20px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  background: none;
+  border: none;
+  width: 251px;
+  height: 31px;
+}
+body .sec2-blog2 .drop .tormoz form div input:focus {
+  border: none;
+  outline: none;
+}
+body .sec2-blog2 .drop .tormoz form div button {
+  background: none;
+}
+body .sec2-blog2 .drop .tormoz .slavik212px {
+  width: 375px;
+  height: 288px;
+  background-color: #242424;
+  height: 256px;
+  width: 375px;
+  margin-top: 32px;
+  padding-top: 32px;
+}
+body .sec2-blog2 .drop .tormoz .slavik212px h2 {
+  position: relative;
+  left: 32px;
+}
+body .sec2-blog2 .drop .tormoz .slavik212px .aperol {
+  margin-top: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 312px;
+  position: relative;
+  left: 32px;
+}
+body .sec2-blog2 .drop .tormoz .slavik212px .aperol h5 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  background: none;
+  border: none;
+  color: #AAAAAA;
+}
+body .sec2-blog2 .drop .tormoz .slavik212px .aperol hr {
+  width: 159px;
+  height: 1px;
+}
+body .sec2-blog2 .drop .tormoz .stake {
+  margin-top: 32px;
+  height: 798px;
+  width: 375px;
+  background-color: #242424;
+}
+body .sec2-blog2 .drop .tormoz .stake h2 {
+  position: relative;
+  left: 32px;
+  top: 32px;
+}
+body .sec2-blog2 .drop .tormoz .stake .nogtik {
+  display: flex;
+  gap: 100px;
+}
+body .sec2-blog2 .drop .tormoz .stake .nogtik h6 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #FFFFFF;
+  position: relative;
+  left: 32px;
+  margin-top: 32px;
+}
+body .sec2-blog2 .drop .tormoz .stake p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+  width: 311px;
+  position: relative;
+  left: 32px;
+  margin-top: 52px;
+}
+body .sec2-blog2 .drop .tormoz .stake button {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #DCCA87;
+  background: none;
+  margin-top: 12px;
+}
+body .sec2-blog2 .drop .tormoz .opacha {
+  height: 178px;
+  width: 375px;
+  padding-top: 32px;
+  background-color: #242424;
+  margin-top: 32px;
+}
+body .sec2-blog2 .drop .tormoz .opacha h2 {
+  position: relative;
+  left: 32px;
+}
+body .sec2-blog2 .drop .tormoz .opacha div {
+  margin-top: 30px;
+  position: relative;
+  left: 32px;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 8px;
+}
+body .sec2-blog2 .drop .tormoz .opacha div h4 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+}
+body .sec2-blog2 .drop .tormoz .opacha div hr {
+  border: 1px solid #DCCA87;
+  width: 16px;
+}
+body .sec2-blog2 .drop .tormoz .bibik {
+  margin-top: 32px;
+  width: 343px;
+  height: 162px;
+  padding-top: 32px;
+  padding-left: 32px;
+  background-color: #242424;
+}
+body .sec3-blog {
+  width: 100%;
+  height: 1000px;
+}
+body .sec3-blog h2 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+  position: relative;
+  left: 310px;
+}
+body .sec3-blog .miniau-hlopzia {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+body .sec3-blog .miniau-hlopzia p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  vertical-align: middle;
+  color: #AAAAAA;
+  margin-top: 5px;
+}
+body .sec3-blog .miniau-hlopzia .div1 {
+  display: flex;
+  gap: 572px;
+}
+body .sec3-blog .pups2 {
+  position: relative;
+  left: 121px;
+}
+body .sec3-blog .pups2 .div1 p {
+  position: relative;
+  left: -130px;
+}
+body .sec3-blog form {
+  position: relative;
+  left: 484px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+body .sec3-blog form div {
+  display: flex;
+  gap: 32px;
+}
+body .sec3-blog form div h5 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  vertical-align: middle;
+  color: #FFFFFF;
+}
+body .sec3-blog form div p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  vertical-align: middle;
+  color: #AAAAAA;
+}
+body .sec3-blog form input {
+  width: 635px;
+  padding-bottom: 110px;
+}
+body .sec4-blog form {
+  position: relative;
+  left: 382px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+body .sec4-blog form h2 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+}
+body .sec4-blog form .stas-gazuy {
+  width: 635px;
+  padding-bottom: 110px;
+}
+body .sec4-blog form .maxbr-gandon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+body .sec4-blog form .maxbr-gandon input {
+  width: 301px;
+  height: 60px;
+}
+body .sec4-blog form .maxbr-loh {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+body .sec4-blog form .maxbr-loh p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  vertical-align: middle;
+  color: #AAAAAA;
+}
+body .sec4-blog form .checkbox0 {
+  width: 18px;
+  height: 18px;
+  background: none;
+  border: 1px solid #DCCA87;
+}
+body .sec1-menu {
+  width: 100%;
+  height: 685px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 129px;
+}
+body .sec1-menu div {
+  width: 495px;
+}
+body .sec1-menu div p {
+  margin-top: 28px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 175%;
+  letter-spacing: 4%;
+  color: #AAAAAA;
+}
+body .sec1-menu div h4 {
+  margin-top: 28px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 175%;
+  letter-spacing: 15%;
+  color: #DCCA87;
+}
+body .sec2-menu {
+  width: 100%;
+  height: 2000px;
+}
+body .sec2-menu .anaste {
+  position: relative;
+  left: 200px;
+  margin-bottom: 33px;
+  margin-top: 130px;
+}
+body .sec2-menu .top1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+body .sec2-menu .top1 h1 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 64px;
+  color: #DCCA87;
+  line-height: 130%;
+  letter-spacing: 4%;
+  position: relative;
+  top: -15px;
+}
+body .sec2-menu .top1 hr {
+  width: 992px;
+  border: 1px solid rgba(220, 202, 135, 0.3411764706);
+  position: relative;
+  top: 5px;
+}
+body .sec2-menu .top1 h5 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 32px;
+  color: #DCCA87;
+  line-height: 130%;
+  letter-spacing: 12%;
+}
+body .sec2-menu .top2 {
+  gap: 60px;
+}
+body .sec2-menu .niam {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+}
+body .sec2-menu .niam div {
+  width: 412px;
+}
+body .sec2-menu .niam div h5 {
+  font-family: "Cormorant Upright", serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: capitalize;
+  color: #DCCA87;
+}
+body .sec2-menu .niam div p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  color: #AAAAAA;
+  line-height: 175%;
+  letter-spacing: 1.5%;
+}
+body .modalka {
+  display: none;
+  width: 720px;
+  height: 680px;
+  position: fixed;
+  top: 150px;
+  left: 510px;
+  background-color: #0C0B08;
+  z-index: 9999999999;
+  text-align: center;
+  border: #DCCA87 1px solid;
+}
+body .modalka .close {
+  position: relative;
+  left: 320px;
+  top: 20px;
+}
+body .modalka p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  color: #AAAAAA;
+  line-height: 175%;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-bottom: -25px;
+}
+body .modalka form {
+  display: flex;
+  flex-direction: column;
+}
+body .modalka form .de-drop {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+body .modalka form .de-drop div h5 {
+  margin-bottom: 10px;
+  text-align: left;
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  color: #F5EFDB;
+  line-height: 130%;
+}
+body .modalka form .de-drop div input {
+  width: 285px;
+}
+body .modalka form .nema-dropa h5 {
+  margin-bottom: 10px;
+  text-align: left;
+  font-family: Cormorant Upright;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  color: #F5EFDB;
+  line-height: 130%;
+}
+body .modalka form .nema-dropa input {
+  width: 610px;
+}
+body .modalka form button {
+  width: 630px;
+  height: 52px;
 }/*# sourceMappingURL=page.css.map */
